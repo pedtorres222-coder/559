@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bono 100% - Baireslots</title>
+  <meta name="description" content="Reclamá tu bono de bienvenida 100%. Atención personalizada por WhatsApp.">
+  <style>
+    body {
+      margin: 0;
+      background: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+    .hero {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+    }
+    .hero a {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+    .hero img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      animation: shine 3s infinite alternate;
+    }
+    @keyframes shine {
+      from { filter: brightness(1); }
+      to   { filter: brightness(1.15); }
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 50;
+      animation: pulse 1.5s infinite;
+    }
+    .whatsapp-float img {
+      width: 60px;
+      height: 60px;
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+      100% { transform: scale(1); }
+    }
+  </style>
+
+  <!-- Pixel comentado para evitar advertencias -->
+  <!--
+  <script>
+    fbq('init', 'TU_PIXEL_AQUI'); 
+    fbq('track', 'PageView');
+  </script>
+  -->
+
+</head>
+<body>
+
+<div class="hero">
+  <a href="https://ibb.co/DHt4wPdf">
+    <img src="https://i.ibb.co/HfV7GLZT/45454.png" alt="45454">
+  </a>
+</div>
+
+<a href="https://wa.me/54911257775562?text=Quiero%20reclamar%20mi%20bono%20del%20100%25" 
+   class="whatsapp-float">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+</a>
+
+</body>
+</html>
